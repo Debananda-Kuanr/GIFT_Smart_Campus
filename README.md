@@ -1,2 +1,2 @@
-<!-- # GIFT_Smart_Campus
-we are going to add some modules for our project architecture -->
+# GIFT_Smart_Campus
+we are going to add some modules for our project architecture
